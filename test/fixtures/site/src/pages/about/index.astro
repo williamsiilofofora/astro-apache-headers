@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="About">
+  <h1>About</h1>
+  <p id="about-inline">pending</p>
+  <!-- Different inline script, only on this page: the site-wide CSP must allow it
+       when the ClientRouter swaps pages without a full load. -->
+  <script is:inline data-astro-rerun>
+    document.getElementById('about-inline').textContent = 'about-inline-ok';
+  </script>
+</Base>

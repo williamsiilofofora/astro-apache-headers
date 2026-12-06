@@ -1,0 +1,79 @@
+{
+  "name": "astro-apache-headers",
+  "version": "0.1.6",
+  "description": "Astro integration for static sites on Apache shared hosting: generates .htaccess with a real Content-Security-Policy header (automatic SHA-256 hashes of inline scripts), security headers and long-term caching for /_astro/, with strict build-time checks.",
+  "license": "MIT",
+  "author": "Williams Kubiak (https://lezartsduweb.fr)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/williamsiilofofora/astro-apache-headers.git"
+  },
+  "homepage": "https://github.com/williamsiilofofora/astro-apache-headers#readme",
+  "bugs": {
+    "url": "https://github.com/williamsiilofofora/astro-apache-headers/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "astro",
+    "astro-integration",
+    "withastro",
+    "apache",
+    "htaccess",
+    "csp",
+    "content-security-policy",
+    "security-headers",
+    "hsts",
+    "static-site",
+    "shared-hosting"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "astro-apache-headers": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.fr.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run test/unit test/integration",
+    "test:apache": "vitest run test/apache",
+    "test:all": "vitest run",
+    "test:pack": "node scripts/test-pack.mjs",
+    "prepublishOnly": "npm run typecheck && npm run test:all"
+  },
+  "peerDependencies": {
+    "astro": "^5.0.0 || ^6.0.0 || ^7.0.0"
+  },
+  "peerDependenciesMeta": {
+    "astro": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "parse5": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "astro": "^7.4.0",
+    "playwright-core": "1.63.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.0"
+  }
+}

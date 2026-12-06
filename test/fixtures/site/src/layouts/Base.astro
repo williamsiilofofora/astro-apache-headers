@@ -1,0 +1,35 @@
+---
+import { ClientRouter } from 'astro:transitions';
+interface Props { title: string }
+const { title } = Astro.props;
+const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Fixture', url: 'https://example.com/' };
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>{title}</title>
+    <ClientRouter />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <!-- Inline script present on every page (theme bootstrap) -->
+    <script is:inline>
+      document.documentElement.dataset.theme = 'dark';
+      window.__inlineRuns = (window.__inlineRuns || 0) + 1;
+    </script>
+  </head>
+  <body>
+    <nav><a href="/">Home</a> <a href="/about/" id="to-about">About</a></nav>
+    <main><slot /></main>
+    <p id="processed">pending</p>
+    <!-- Processed (bundled) script -->
+    <script>
+      document.addEventListener('astro:page-load', () => {
+        const el = document.getElementById('processed');
+        if (el) el.textContent = 'processed-ok';
+      });
+    </script>
+  </body>
+</html>
+<style>
+  main { font-family: system-ui, sans-serif; }
+</style>

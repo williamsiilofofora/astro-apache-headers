@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Home">
+  <h1>Home</h1>
+  <p id="home-inline">pending</p>
+  <script is:inline>
+    document.getElementById('home-inline').textContent = 'home-inline-ok';
+  </script>
+</Base>

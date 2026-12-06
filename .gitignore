@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.tgz
+test/fixtures/site/.astro/
+test/fixtures/site/dist/
