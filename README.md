@@ -4,7 +4,12 @@
 
 # astro-apache-headers
 
+[![npm version](https://img.shields.io/npm/v/astro-apache-headers?logo=npm&color=CB3837)](https://www.npmjs.com/package/astro-apache-headers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20.19.0-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Astro](https://img.shields.io/badge/Astro-5%20%7C%206%20%7C%207-7C3AED?logo=astro&logoColor=white)](https://astro.build/)
 [![CI](https://github.com/williamsiilofofora/astro-apache-headers/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/williamsiilofofora/astro-apache-headers/actions/workflows/ci.yml)
+
 
 An Astro integration for **static sites hosted on Apache shared hosting** (OVH, o2switch, Hostinger, Infomaniak…). At build time it writes a `.htaccess` that sends:
 
