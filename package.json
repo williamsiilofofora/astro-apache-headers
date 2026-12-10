@@ -50,6 +50,7 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
+    "build:compile": "tsc -p tsconfig.build.json",
     "prepack": "node scripts/build.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run test/unit test/integration",
