@@ -2,6 +2,8 @@
 
 [English](./README.md) · **Français**
 
+[![CI](https://github.com/williamsiilofofora/astro-apache-headers/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/williamsiilofofora/astro-apache-headers/actions/workflows/ci.yml)
+
 Une intégration Astro pour les **sites statiques hébergés sur un Apache mutualisé** (OVH, o2switch, Hostinger, Infomaniak…). À la construction, elle écrit un `.htaccess` qui envoie :
 
 - un vrai **en-tête HTTP `Content-Security-Policy`**, avec les empreintes SHA-256 de chaque script en ligne, calculées automatiquement ;
