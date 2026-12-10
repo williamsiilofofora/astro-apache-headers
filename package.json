@@ -72,7 +72,7 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "astro": "^7.4.0",
-    "playwright-core": "1.63.0",
+    "playwright-core": "1.65.2",
     "typescript": "^5.9.0",
     "vitest": "^5.1.0"
   }
