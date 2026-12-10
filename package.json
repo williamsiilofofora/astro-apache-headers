@@ -71,7 +71,7 @@
     "parse5": "^8.0.0"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.6.11",
     "astro": "^7.4.0",
     "playwright-core": "1.65.2",
     "typescript": "^7.0.2",
