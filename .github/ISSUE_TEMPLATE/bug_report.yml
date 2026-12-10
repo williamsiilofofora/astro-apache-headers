@@ -1,0 +1,130 @@
+name: Bug report
+description: Report a reproducible bug in astro-apache-headers
+title: "[Bug]: "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug.
+
+        For security vulnerabilities, please follow our
+        [Security Policy](https://github.com/williamsiilofofora/astro-apache-headers/security/policy).
+
+        Do not include credentials or sensitive information.
+
+  - type: checkboxes
+    id: preliminary
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have searched for existing issues.
+          required: true
+        - label: I have checked the documentation.
+          required: true
+
+  - type: input
+    id: package-version
+    attributes:
+      label: astro-apache-headers version
+      placeholder: "0.1.6"
+    validations:
+      required: true
+
+  - type: input
+    id: astro-version
+    attributes:
+      label: Astro version
+      placeholder: "7.4.14 or N/A for CLI usage"
+    validations:
+      required: true
+
+  - type: input
+    id: node-version
+    attributes:
+      label: Node.js version
+      placeholder: "22.x"
+    validations:
+      required: true
+
+  - type: input
+    id: apache-version
+    attributes:
+      label: Apache version
+      placeholder: "2.4.x or unknown"
+
+  - type: dropdown
+    id: operating-system
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: usage
+    attributes:
+      label: Usage
+      options:
+        - Astro integration
+        - Standalone CLI
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: Describe the problem clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Provide a minimal reproducible example.
+      placeholder: |
+        1. Configure the integration...
+        2. Run the build...
+        3. Observe the error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: configuration
+    attributes:
+      label: Relevant configuration
+      description: Remove any sensitive information.
+      render: typescript
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      render: shell
+
+  - type: input
+    id: reproduction-repository
+    attributes:
+      label: Minimal reproduction repository
+      placeholder: "https://github.com/..."

@@ -1,0 +1,75 @@
+name: Compatibility issue
+description: Report an Astro, Apache or hosting compatibility issue
+title: "[Compatibility]: "
+labels: ["compatibility"]
+
+body:
+  - type: input
+    id: package-version
+    attributes:
+      label: astro-apache-headers version
+    validations:
+      required: true
+
+  - type: input
+    id: astro-version
+    attributes:
+      label: Astro version
+    validations:
+      required: true
+
+  - type: input
+    id: apache-version
+    attributes:
+      label: Apache version
+
+  - type: input
+    id: hosting-provider
+    attributes:
+      label: Hosting provider
+      placeholder: "OVHcloud, o2switch, local Apache..."
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Hosting environment
+      options:
+        - Shared hosting
+        - VPS
+        - Dedicated server
+        - Local development
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: modules
+    attributes:
+      label: Available Apache modules
+      placeholder: "mod_headers, mod_rewrite, mod_expires..."
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Compatibility problem
+    validations:
+      required: true
+
+  - type: textarea
+    id: htaccess
+    attributes:
+      label: Generated .htaccess
+      description: Remove any sensitive information.
+      render: apache
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Apache error logs
+      render: shell
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Workaround
+      description: Have you found a temporary solution?
