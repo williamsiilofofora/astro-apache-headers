@@ -3,3 +3,5 @@ dist/
 *.tgz
 test/fixtures/site/.astro/
 test/fixtures/site/dist/
+# Temporary Astro integration test builds
+/test/fixtures/.aah-astro-*/
